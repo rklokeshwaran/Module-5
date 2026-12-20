@@ -13,7 +13,22 @@ To write a Python program that creates a **Student** class with a **default cons
 ## 🧾 Program
 
 Add code here
-
+'''
+name=input()
+class Student:
+    def __init__(self):
+        self.a=name
+    def show(self):
+        print("Welcome",self.a)
+s=Student()
+s.show()
+'''
 ## Output
+'''
+PS C:\Users\acer\Desktop\python_projects\Module-5> & 'C:\Users\acer\AppData\Local\Programs\Python\Python314\python.exe' 'c:\Users\acer\Desktop\python_projects\Module-5\constructor.py'
+Lokesh
+Welcome Lokesh
+'''
+<img width="947" height="92" alt="image" src="https://github.com/user-attachments/assets/f7a23311-161d-41b2-a5f3-63214c6393c5" />
 
 ## Result
